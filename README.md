@@ -10,6 +10,7 @@ A small, intentionally scoped FastAPI service for managing customer orders. This
 - Illustrative Terraform for an AWS ECS task role and task definition.
 - Automated API tests.
 
+
 ## Run locally
 
 Requires Python 3.11+.
